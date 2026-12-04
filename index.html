@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABHI TECH LAB</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#070b16;color:#fff;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px 18px;background:#101a30;
+ border-bottom:1px solid #243b60;
+}
+header h1{margin:0;color:#54a9ff;font-size:25px}
+header p{color:#9db1d0;font-size:12px}
+main{padding:18px;max-width:950px;margin:auto}
+.hero{
+ padding:24px 18px;border-radius:16px;
+ background:linear-gradient(135deg,#102d55,#101326);
+ margin-bottom:20px;
+}
+.hero h2{font-size:27px;margin:0 0 10px}
+.hero p{color:#b4c8e6;line-height:1.6}
+.grid{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:12px;
+}
+.card{
+ background:#111c31;border:1px solid #263d60;
+ border-radius:14px;padding:17px;
+ min-height:145px;
+}
+.card .emoji{font-size:30px}
+.card h3{color:#65b5ff;margin:12px 0 7px}
+.card p{font-size:13px;color:#b0bfd7;line-height:1.5}
+button{
+ background:#1677df;color:white;border:0;
+ border-radius:9px;padding:11px 15px;
+ font-weight:bold;cursor:pointer;
+}
+button:active{opacity:.7}
+.panel{
+ margin-top:20px;padding:18px;
+ background:#111c31;border-radius:14px;
+ border:1px solid #263d60;
+}
+input,textarea{
+ width:100%;padding:13px;margin:10px 0;
+ background:#080f20;color:white;
+ border:1px solid #345078;border-radius:8px;
+}
+#output{
+ color:#8fc5ff;white-space:pre-wrap;
+ line-height:1.6;margin-top:12px;
+}
+footer{
+ text-align:center;padding:25px;
+ color:#7185a5;font-size:12px;
+}
+@media(max-width:400px){
+ .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚡ ABHI TECH LAB</h1>
+<p>AI • CLOUD • CYBER SECURITY • NETWORKING</p>
+</header>
+
+<main>
+<section class="hero">
+<h2>Build Your Technology Future</h2>
+<p>Welcome to ABHI TECH LAB. Explore Artificial Intelligence,
+Cloud Computing, Cyber Security, Networking and Microchip Technology.</p>
+<button onclick="showSection('ai')">Explore AI Studio</button>
+</section>
+
+<div class="grid">
+<div class="card">
+<div class="emoji">🤖</div>
+<h3>AI STUDIO</h3>
+<p>Learn AI, Python, AI assistants and application development.</p>
+<button onclick="showSection('ai')">Open AI</button>
+</div>
+
+<div class="card">
+<div class="emoji">☁️</div>
+<h3>CLOUD SERVER</h3>
+<p>Learn hosting, backend, databases and cloud computing.</p>
+<button onclick="showSection('cloud')">Open Cloud</button>
+</div>
+
+<div class="card">
+<div class="emoji">🛡️</div>
+<h3>CYBER SECURITY</h3>
+<p>Learn online safety, Linux and ethical security in practice labs.</p>
+<button onclick="showSection('security')">Open Security</button>
+</div>
+
+<div class="card">
+<div class="emoji">🌐</div>
+<h3>NETWORKING</h3>
+<p>Explore IP addresses, DNS, routers and network fundamentals.</p>
+<button onclick="showSection('network')">Open Networking</button>
+</div>
+
+<div class="card">
+<div class="emoji">🔬</div>
+<h3>MICROCHIP LAB</h3>
+<p>Learn electronics, semiconductors and digital logic.</p>
+<button onclick="showSection('chip')">Open Microchip</button>
+</div>
+
+<div class="card">
+<div class="emoji">📚</div>
+<h3>LEARNING CENTER</h3>
+<p>Build your technology knowledge step by step.</p>
+<button onclick="showSection('learn')">Start Learning</button>
+</div>
+</div>
+
+<section class="panel" id="workspace">
+<h2 id="sectionTitle">🤖 AI Assistant</h2>
+<p id="sectionDescription">Welcome to your technology workspace.</p>
+<textarea id="question" rows="3"
+placeholder="Write your question here..."></textarea>
+<button onclick="askAssistant()">Submit Question</button>
+<div id="output">Your workspace is ready!</div>
+</section>
+</main>
+
+<footer>
+ABHI TECH LAB © 2026<br>
+Learn • Build • Create • Innovate
+</footer>
+
+<script>
+const sections={
+ai:["🤖 AI STUDIO","Learn Artificial Intelligence, Python, prompts and AI app development."],
+cloud:["☁️ CLOUD SERVER","Learn cloud hosting, databases, backend and APIs."],
+security:["🛡️ CYBER SECURITY","Learn password safety, Linux fundamentals and defensive security."],
+network:["🌐 NETWORKING","Learn IP addresses, DNS, HTTP, routers and network protocols."],
+chip:["🔬 MICROCHIP LAB","Learn semiconductors, transistors and digital logic."],
+learn:["📚 LEARNING CENTER","Choose a subject and build your knowledge with practical projects."]
+};
+
+function showSection(name){
+const s=sections[name];
+document.getElementById("sectionTitle").textContent=s[0];
+document.getElementById("sectionDescription").textContent=s[1];
+document.getElementById("output").textContent=
+"Welcome! Your "+name.toUpperCase()+" learning workspace is open.";
+document.getElementById("workspace").scrollIntoView({behavior:"smooth"});
+}
+
+function askAssistant(){
+const q=document.getElementById("question").value.trim();
+const out=document.getElementById("output");
+if(!q){out.textContent="Please enter a question first.";return;}
+out.textContent="Your question has been entered:\n"+q+
+"\n\nThis is the starter demo. Connect an AI API to enable real AI answers.";
+}
+</script>
+</body>
+  </html>
+  
