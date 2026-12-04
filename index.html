@@ -159,14 +159,47 @@ document.getElementById("output").textContent=
 document.getElementById("workspace").scrollIntoView({behavior:"smooth"});
 }
 
-function askAssistant(){
-const q=document.getElementById("question").value.trim();
-const out=document.getElementById("output");
-if(!q){out.textContent="Please enter a question first.";return;}
-out.textContent="Your question has been entered:\n"+q+
-"\n\nThis is the starter demo. Connect an AI API to enable real AI answers.";
-}
+
 </script>
 </body>
   </html>
-  
+ 
+function askAssistant(){
+ const q=document.getElementById("question").value.trim().toLowerCase();
+ const out=document.getElementById("output");
+
+ if(!q){
+  out.textContent="Please enter your question first.";
+  return;
+ }
+
+ let answer="";
+
+ if(q.includes("hello") || q.includes("नमस्ते")){
+  answer="Welcome to ABHI TECH LAB! How can I help you?";
+ }
+ else if(q.includes("ai")){
+  answer="AI means Artificial Intelligence. It helps computers perform intelligent tasks.";
+ }
+ else if(q.includes("cloud") || q.includes("server")){
+  answer="Cloud Computing provides servers, storage and computing services over the internet.";
+ }
+ else if(q.includes("cyber") || q.includes("security")){
+  answer="Cyber Security protects computers, networks and information from unauthorized access.";
+ }
+ else if(q.includes("network")){
+  answer="Networking connects computers and devices. Learn IP, DNS, HTTP and routers.";
+ }
+ else if(q.includes("python") || q.includes("coding")){
+  answer="Python is a programming language used in AI, automation and software development.";
+ }
+ else if(q.includes("microchip") || q.includes("chip")){
+  answer="Microchips are semiconductor circuits used in computers, phones and electronic devices.";
+ }
+ else{
+  answer="Welcome to ABHI TECH LAB! Ask me about AI, Cloud, Cyber Security, Networking, Python or Microchips.";
+ }
+
+ out.textContent=answer;
+}
+
