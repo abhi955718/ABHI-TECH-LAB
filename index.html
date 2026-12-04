@@ -1,83 +1,43 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ABHI TECH LAB</title>
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;background:#070b16;color:#fff;
- font-family:Arial,sans-serif;
-}
-header{
- padding:22px 18px;background:#101a30;
- border-bottom:1px solid #243b60;
-}
-header h1{margin:0;color:#54a9ff;font-size:25px}
-header p{color:#9db1d0;font-size:12px}
-main{padding:18px;max-width:950px;margin:auto}
-.hero{
- padding:24px 18px;border-radius:16px;
- background:linear-gradient(135deg,#102d55,#101326);
- margin-bottom:20px;
-}
-.hero h2{font-size:27px;margin:0 0 10px}
-.hero p{color:#b4c8e6;line-height:1.6}
-.grid{
- display:grid;grid-template-columns:repeat(2,1fr);
- gap:12px;
-}
-.card{
- background:#111c31;border:1px solid #263d60;
- border-radius:14px;padding:17px;
- min-height:145px;
-}
-.card .emoji{font-size:30px}
-.card h3{color:#65b5ff;margin:12px 0 7px}
-.card p{font-size:13px;color:#b0bfd7;line-height:1.5}
-button{
- background:#1677df;color:white;border:0;
- border-radius:9px;padding:11px 15px;
- font-weight:bold;cursor:pointer;
-}
-button:active{opacity:.7}
-.panel{
- margin-top:20px;padding:18px;
- background:#111c31;border-radius:14px;
- border:1px solid #263d60;
-}
-input,textarea{
- width:100%;padding:13px;margin:10px 0;
- background:#080f20;color:white;
- border:1px solid #345078;border-radius:8px;
-}
-#output{
- color:#8fc5ff;white-space:pre-wrap;
- line-height:1.6;margin-top:12px;
-}
-footer{
- text-align:center;padding:25px;
- color:#7185a5;font-size:12px;
-}
-@media(max-width:400px){
- .grid{grid-template-columns:1fr}
-}
+body{margin:0;background:#070b16;color:white;font-family:Arial,sans-serif}
+header{padding:22px;background:#101a30;border-bottom:1px solid #29476e}
+header h1{margin:0;color:#54a9ff}
+header p{color:#a9bddb}
+main{max-width:1000px;margin:auto;padding:16px}
+.hero{padding:22px;background:linear-gradient(135deg,#102d55,#101326);border-radius:16px;margin-bottom:20px}
+.hero p,.card p,.panel p{color:#bdcce1;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card,.panel{background:#111c31;border:1px solid #29476e;border-radius:14px;padding:17px}
+.card h3{color:#65b5ff}
+.emoji{font-size:30px}
+button{background:#1677df;color:white;border:0;border-radius:9px;padding:12px 16px;font-weight:bold;margin:4px;cursor:pointer}
+button:hover{background:#0861bd}
+textarea,input{width:100%;padding:13px;margin:10px 0;background:#080f20;color:white;border:1px solid #345078;border-radius:8px;font-size:15px}
+.panel{margin-top:20px}
+#output{background:#080f20;border:1px solid #345078;border-radius:10px;padding:15px;color:#a8d3ff;white-space:pre-wrap;line-height:1.7;min-height:60px;margin-top:12px}
+footer{text-align:center;padding:25px;color:#8497b4;font-size:13px}
+@media(max-width:450px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <header>
 <h1>⚡ ABHI TECH LAB</h1>
-<p>AI • CLOUD • CYBER SECURITY • NETWORKING</p>
+<p>AI • CLOUD • CYBER SECURITY • NETWORKING • MICROCHIPS</p>
 </header>
 
 <main>
 <section class="hero">
 <h2>Build Your Technology Future</h2>
-<p>Welcome to ABHI TECH LAB. Explore Artificial Intelligence,
-Cloud Computing, Cyber Security, Networking and Microchip Technology.</p>
+<p>Welcome to ABHI TECH LAB. Explore technology, learn new skills and build projects step by step.</p>
 <button onclick="showSection('ai')">Explore AI Studio</button>
 </section>
 
@@ -85,53 +45,55 @@ Cloud Computing, Cyber Security, Networking and Microchip Technology.</p>
 <div class="card">
 <div class="emoji">🤖</div>
 <h3>AI STUDIO</h3>
-<p>Learn AI, Python, AI assistants and application development.</p>
+<p>Learn Artificial Intelligence, Python and AI assistants.</p>
 <button onclick="showSection('ai')">Open AI</button>
 </div>
 
 <div class="card">
 <div class="emoji">☁️</div>
 <h3>CLOUD SERVER</h3>
-<p>Learn hosting, backend, databases and cloud computing.</p>
+<p>Learn hosting, databases, servers and backend.</p>
 <button onclick="showSection('cloud')">Open Cloud</button>
 </div>
 
 <div class="card">
 <div class="emoji">🛡️</div>
 <h3>CYBER SECURITY</h3>
-<p>Learn online safety, Linux and ethical security in practice labs.</p>
+<p>Learn online safety and defensive cybersecurity.</p>
 <button onclick="showSection('security')">Open Security</button>
 </div>
 
 <div class="card">
 <div class="emoji">🌐</div>
 <h3>NETWORKING</h3>
-<p>Explore IP addresses, DNS, routers and network fundamentals.</p>
+<p>Explore IP addresses, DNS and network basics.</p>
 <button onclick="showSection('network')">Open Networking</button>
 </div>
 
 <div class="card">
 <div class="emoji">🔬</div>
 <h3>MICROCHIP LAB</h3>
-<p>Learn electronics, semiconductors and digital logic.</p>
+<p>Learn semiconductors, electronics and digital logic.</p>
 <button onclick="showSection('chip')">Open Microchip</button>
 </div>
 
 <div class="card">
 <div class="emoji">📚</div>
 <h3>LEARNING CENTER</h3>
-<p>Build your technology knowledge step by step.</p>
+<p>Learn technology step by step.</p>
 <button onclick="showSection('learn')">Start Learning</button>
 </div>
 </div>
 
 <section class="panel" id="workspace">
-<h2 id="sectionTitle">🤖 AI Assistant</h2>
-<p id="sectionDescription">Welcome to your technology workspace.</p>
-<textarea id="question" rows="3"
-placeholder="Write your question here..."></textarea>
+<h2 id="sectionTitle">🤖 AI Assistant Demo</h2>
+<p id="sectionDescription">Ask a technology question in Hindi or English.</p>
+
+<textarea id="question" rows="4" placeholder="अपना सवाल यहाँ लिखें..."></textarea>
 <button onclick="askAssistant()">Submit Question</button>
-<div id="output">Your workspace is ready!</div>
+<button onclick="clearQuestion()">Clear</button>
+
+<div id="output">Welcome to ABHI TECH LAB! आपका Learning Workspace तैयार है।</div>
 </section>
 </main>
 
@@ -142,92 +104,78 @@ Learn • Build • Create • Innovate
 
 <script>
 const sections={
-ai:["🤖 AI STUDIO","Learn Artificial Intelligence, Python, prompts and AI app development."],
-cloud:["☁️ CLOUD SERVER","Learn cloud hosting, databases, backend and APIs."],
-security:["🛡️ CYBER SECURITY","Learn password safety, Linux fundamentals and defensive security."],
-network:["🌐 NETWORKING","Learn IP addresses, DNS, HTTP, routers and network protocols."],
-chip:["🔬 MICROCHIP LAB","Learn semiconductors, transistors and digital logic."],
-learn:["📚 LEARNING CENTER","Choose a subject and build your knowledge with practical projects."]
+ai:["🤖 AI STUDIO","Artificial Intelligence, Python और AI Assistant सीखें।"],
+cloud:["☁️ CLOUD SERVER","Cloud Hosting, Database और Backend सीखें।"],
+security:["🛡️ CYBER SECURITY","Online Safety और Defensive Security सीखें।"],
+network:["🌐 NETWORKING","IP Address, DNS और Network Protocols सीखें।"],
+chip:["🔬 MICROCHIP LAB","Semiconductors और Digital Electronics सीखें।"],
+learn:["📚 LEARNING CENTER","अपनी पसंद का विषय चुनें और सीखना शुरू करें।"]
+};
 
- 
+function showSection(name){
+ const s=sections[name];
+ document.getElementById("sectionTitle").textContent=s[0];
+ document.getElementById("sectionDescription").textContent=s[1];
+ document.getElementById("output").textContent="Welcome! आपका "+name.toUpperCase()+" Workspace खुल गया है।";
+ document.getElementById("workspace").scrollIntoView({behavior:"smooth"});
+}
+
 function askAssistant(){
  const q=document.getElementById("question").value.trim().toLowerCase();
  const out=document.getElementById("output");
 
  if(!q){
-  out.textContent="Please enter your question first.";
+  out.textContent="कृपया पहले अपना सवाल लिखें।";
   return;
  }
 
  let answer="";
 
- if(q.includes("hello") || q.includes("नमस्ते")){
-  answer="Welcome to ABHI TECH LAB! How can I help you?";
+ if(q.includes("नमस्ते")||q.includes("hello")||q.includes("हेलो")){
+  answer="नमस्ते! ABHI TECH LAB में आपका स्वागत है। आप क्या सीखना चाहते हैं?";
  }
- else if(q.includes("ai")){
-  answer="AI means Artificial Intelligence. It helps computers perform intelligent tasks.";
+ else if(q.includes("ai")||q.includes("एआई")||q.includes("आर्टिफिशियल इंटेलिजेंस")){
+  answer="AI का पूरा नाम Artificial Intelligence है। यह तकनीक कंप्यूटर को भाषा समझने, जानकारी का विश्लेषण करने और कई बुद्धिमान कार्य करने में मदद करती है।";
  }
- else if(q.includes("cloud") || q.includes("server")){
-  answer="Cloud Computing provides servers, storage and computing services over the internet.";
+ else if(q.includes("cloud")||q.includes("क्लाउड")||q.includes("server")||q.includes("सर्वर")){
+  answer="Cloud Computing इंटरनेट के जरिए सर्वर, स्टोरेज और कंप्यूटिंग सेवाएँ उपलब्ध कराती है।";
  }
- else if(q.includes("cyber") || q.includes("security")){
-  answer="Cyber Security protects computers, networks and information from unauthorized access.";
+ else if(q.includes("cyber")||q.includes("security")||q.includes("साइबर")||q.includes("सुरक्षा")){
+  answer="Cyber Security कंप्यूटर, नेटवर्क और डेटा की सुरक्षा का क्षेत्र है। मजबूत पासवर्ड, सॉफ्टवेयर अपडेट और दो-स्तरीय सुरक्षा जरूरी हैं।";
  }
- else if(q.includes("network")){
-  answer="Networking connects computers and devices. Learn IP, DNS, HTTP and routers.";
+ else if(q.includes("network")||q.includes("नेटवर्क")||q.includes("ip address")){
+  answer="Networking में कंप्यूटर और अन्य डिवाइस आपस में जुड़ते हैं। IP Address डिवाइस की पहचान करता है और DNS डोमेन नाम को IP Address से जोड़ता है।";
  }
- else if(q.includes("python") || q.includes("coding")){
-  answer="Python is a programming language used in AI, automation and software development.";
+ else if(q.includes("python")||q.includes("पाइथन")||q.includes("coding")||q.includes("कोडिंग")){
+  answer="Python एक लोकप्रिय Programming Language है। इसका इस्तेमाल AI, Automation, Data Analysis और Backend Development में होता है।";
  }
- else if(q.includes("microchip") || q.includes("chip")){
-  answer="Microchips are semiconductor circuits used in computers, phones and electronic devices.";
+ else if(q.includes("microchip")||q.includes("chip")||q.includes("माइक्रोचिप")||q.includes("चिप")){
+  answer="Microchip एक छोटा Electronic Circuit होता है। इसका इस्तेमाल मोबाइल, कंप्यूटर और अन्य इलेक्ट्रॉनिक उपकरणों में होता है।";
+ }
+ else if(q.includes("html")||q.includes("website")||q.includes("वेबसाइट")){
+  answer="HTML वेबसाइट का ढाँचा बनाता है। CSS वेबसाइट को डिजाइन करता है और JavaScript उसमें इंटरैक्टिव फीचर जोड़ता है।";
+ }
+ else if(q.includes("internet")||q.includes("इंटरनेट")){
+  answer="Internet दुनिया भर के कंप्यूटर नेटवर्क को जोड़ता है। इसके जरिए वेबसाइट, ईमेल और ऑनलाइन सेवाएँ काम करती हैं।";
+ }
+ else if(q.includes("password")||q.includes("पासवर्ड")){
+  answer="मजबूत पासवर्ड लंबा और हर खाते के लिए अलग होना चाहिए। पासवर्ड किसी के साथ साझा न करें और Two-Factor Authentication इस्तेमाल करें।";
+ }
+ else if(q.includes("thank")||q.includes("धन्यवाद")||q.includes("शुक्रिया")){
+  answer="आपका स्वागत है! ABHI TECH LAB में सीखते रहिए।";
  }
  else{
-  answer="Welcome to ABHI TECH LAB! Ask me about AI, Cloud, Cyber Security, Networking, Python or Microchips.";
+  answer="इस सवाल का जवाब अभी मेरे Learning Demo में उपलब्ध नहीं है। AI, Cloud, Cyber Security, Networking, Python, HTML या Microchip के बारे में पूछें।";
  }
 
  out.textContent=answer;
+}
+
+function clearQuestion(){
+ document.getElementById("question").value="";
+ document.getElementById("output").textContent="आपका Workspace तैयार है। अपना सवाल लिखें।";
 }
 </script>
 </body>
-</html>
-
-
- const q=document.getElementById("question").value.trim().toLowerCase();
- const out=document.getElementById("output");
-
- if(!q){
-  out.textContent="Please enter your question first.";
-  return;
- }
-
- let answer="";
-
- if(q.includes("hello") || q.includes("नमस्ते")){
-  answer="Welcome to ABHI TECH LAB! How can I help you?";
- }
- else if(q.includes("ai")){
-  answer="AI means Artificial Intelligence. It helps computers perform intelligent tasks.";
- }
- else if(q.includes("cloud") || q.includes("server")){
-  answer="Cloud Computing provides servers, storage and computing services over the internet.";
- }
- else if(q.includes("cyber") || q.includes("security")){
-  answer="Cyber Security protects computers, networks and information from unauthorized access.";
- }
- else if(q.includes("network")){
-  answer="Networking connects computers and devices. Learn IP, DNS, HTTP and routers.";
- }
- else if(q.includes("python") || q.includes("coding")){
-  answer="Python is a programming language used in AI, automation and software development.";
- }
- else if(q.includes("microchip") || q.includes("chip")){
-  answer="Microchips are semiconductor circuits used in computers, phones and electronic devices.";
- }
- else{
-  answer="Welcome to ABHI TECH LAB! Ask me about AI, Cloud, Cyber Security, Networking, Python or Microchips.";
- }
-
- out.textContent=answer;
-}
-
+                     </html>
+ 
